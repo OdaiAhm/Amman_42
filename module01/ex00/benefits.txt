@@ -1,0 +1,6 @@
+| Benefit | Organisation | Main conditions | Portal section |
+|---------|--------------|-----------------|----------------|
+| Work Mobility Pass | Galactic Housing Fund | Work for a private company with at least 10 employees, move for work reasons, and move more than 70 km away or to another planet. These conditions are met. The application must be made before paying any moving costs. This still needs to be verified. | §1 |
+| Towel Grant (interplanetary settling-in grant) | Galactic Mobility Office | Move the main residence to another planet, have an annual household income below €60,000, and apply within 3 months of moving in. The household income is unknown and must be verified. The application deadline must also be respected. | §4 |
+| Moving costs deduction | Galactic Tax Administration | Move because the place of work changes, choose actual expenses instead of the standard 10% allowance, and keep the receipts. The deduction option and availability of receipts must be verified. This option is only worth it if total actual expenses are higher than the 10% allowance. | §5 |
+| Employer contribution | Your employer | Be affected by a relocation or a transfer of headquarters. The contribution depends on the applicable company or collective agreement. Check with the human resources department to confirm whether Lumio offers this contribution. | §6 |

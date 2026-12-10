@@ -1,0 +1,17 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Clarify when the packaging files are needed and whether Helena's approval is required before printing. Inform Sofia. | Project manager (me) | Today, upon returning |
+| Prepare and send Marek a short AUBE status update covering progress, risks and recommendations, including the tight production schedule. | Project manager (me) | In 2 days, before 9:00 AM |
+| Complete and send the 3 matt brass renders to Helena. | Sofia Reyes | In 3 days |
+| Arrange a call with Helena, reassure her, explain that 1,500 lamps are the current launch plan and that 2,000 units are not possible for the launch. Discuss the possible separate delivery of 300 additional lamps one week after the launch and obtain her agreement. | Project manager (me) | Next few days (requested yesterday; exact date not specified) |
+| Confirm the exact number of glass globes and the delivery arrangements to Aiko, depending on the client's decision about the additional 300 lamps. | Thomas Petit, in coordination with the project manager | In 4 days |
+| Finalize the transport booking for the glass globes. | Aiko Nguyen | Not specified |
+| Produce the 3 matt brass prototypes. | Thomas Petit | In 9 days |
+| Coordinate sending or presenting the completed prototypes to Helena. | Project manager and Thomas Petit (inferred) | After completion; exact date not specified |
+| Update the AUBE packaging with the new Bazar Betelgeuse logo using the new brand guidelines. | Sofia Reyes | Not specified |
+| Deliver the 1,500 glass globes to Lumio's Light City site. | Kofi Mensah (Santraginus Glass) | In 21 days |
+| If the client agrees, confirm and coordinate the delivery of 300 additional glass globes separately. | Project manager (me), Thomas Petit and Kofi Mensah | Order confirmation: Not specified. Possible delivery: in 28 days |
+| Assemble the planned 1,500 AUBE lamps with the matt brass finish. | Thomas Petit | In 35 days (calculated estimate) |
+| Coordinate transport of the planned 1,500 lamps to the Bazar Betelgeuse warehouses. | Aiko Nguyen (inferred from logistics role) | In 38 days (calculated estimate) |
+| Coordinate Lumio's readiness for the fixed AUBE launch in all 35 shops and monitor production and delivery risks. | Project manager (me) | In 42 days (fixed launch date) |
+| If the client accepts the proposal, coordinate production and separate delivery of the 300 additional lamps. | Project manager (me), Thomas Petit and Aiko Nguyen | In 49 days (proposed, subject to agreement) |
